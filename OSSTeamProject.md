@@ -1,8 +1,8 @@
 Welcome to the DU_bot wiki!
-# 프로젝트
+# [[프로젝트]]
 21조 디스코드 봇 제작 과제입니다.
-## 커밋
-### 커밋 히스토리
+## [[커밋]]
+### [[커밋 히스토리]]
 
 - map function fix
 - merge du_bot and du_bot2
